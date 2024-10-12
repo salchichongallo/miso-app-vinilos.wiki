@@ -1,3 +1,16 @@
+### Acuerdos generales
+1. Encuentro de planificación semanal todos los lunes a las 7:30 pm.
+2. El material de la semana debe ser revisado antes del encuentro del lunes, tener claro el entregable grupal y las actividades a realizar.
+3. Mantener comunicación y participación activa por grupo de Slack.
+4. Realizar comunicación síncrona con compañeros solo si es necesario.
+5. Revisiones de código y funcionalidad con algún compañero antes de fusionar una rama para seguridad y calidad de entrega.
+
+
+### Metodología de trabajo
+Se realizará una reunión síncrona de planificación todos los lunes por la noche (7:30pm) para organizar los objetivos de la semana, diariamente se mantendrá una comunicación por slack en lo posible mensajes de sincronización y reporte de avances. Los sábados se planea realizar un encuentro síncrono con el fin de concretar el entregable grupal, este encuentro se pretende tener en un horario de 9:00 am.
+
+
+
 ### Ramas
 |Nombre rama | Propósito |
 |------------|-----------|
@@ -11,7 +24,7 @@
 ![image](https://github.com/user-attachments/assets/3ee25a0d-c89b-4c94-b068-4f557a1cc615)
 
 
-### Acuerdos
+### Acuerdos de desarrollo
 | Acción | Quién | Cuando | Dónde | 
 |------------|-----------|---------|-------|
 | Actualizar rama principal con los últimos cambios |Almacenar la versión funcional más reciente del código del proyecto y versionar los cambios realizados al código previamente en las ramas features y mezclados a la rama desarrollo. | Al finalizar el desarrollo de una funcionalidad en la rama feature y luego de mezclarlas en la rama desarrollo.| Rama main local.|
