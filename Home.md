@@ -13,10 +13,10 @@
 [Más información](https://github.com/salchichongallo/miso-app-vinilos/wiki/Inception)
 
 # Sprint 1
-[Más información]()
+[Más información](https://github.com/salchichongallo/miso-app-vinilos/wiki/Sprint-1)
 
 # Sprint 2
-[Más información]()
+[Más información](https://github.com/salchichongallo/miso-app-vinilos/wiki/Sprint-2)
 
 # Sprint 3
-[Más información]()
+[Más información](https://github.com/salchichongallo/miso-app-vinilos/wiki/Sprint-3)
