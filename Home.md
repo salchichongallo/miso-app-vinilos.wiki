@@ -7,4 +7,4 @@
 |Desarrollador| Leiner Jose Barrios Medina | lj.barrios@uniandes.edu.co |
 
 # Acuerdos
-[Acuerdos de flujo de trabajo](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202414-Backend-Grupo11/wiki/Acuerdos-de-flujo-de-trabajo)
+[Acuerdos de flujo de trabajo](https://github.com/salchichongallo/miso-app-vinilos/wiki/Acuerdos)
