@@ -12,7 +12,7 @@
 | [HU15](HU15)         | Agregar un álbum a un artista     |    Como coleccionista quiero agregar un álbum a un artista para actualizar su información.                                                         | Alejandro Bogotá| Jaime Gallo |
 
 ### Evidencias de reunión
-Semana 1: Link de Video
+Semana 1: [Link Video S1](https://uniandes-my.sharepoint.com/:v:/g/personal/j_galindop_uniandes_edu_co/EXuF3UafwJtPtoKRVQM8wE4BLR_PW23SoTwzDdFjtQo8cg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=Z3Axwn)
 
 Semana 2: Link de Video
 
