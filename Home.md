@@ -8,3 +8,15 @@
 
 # Acuerdos
 [Acuerdos de flujo de trabajo](https://github.com/salchichongallo/miso-app-vinilos/wiki/Acuerdos)
+
+# Inseption
+[Más información]()
+
+# Sprint 1
+[Más información]()
+
+# Sprint 2
+[Más información]()
+
+# Sprint 3
+[Más información]()
