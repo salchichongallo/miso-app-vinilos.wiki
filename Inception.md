@@ -16,4 +16,7 @@ Semana 1: [Link Video S1](https://uniandes-my.sharepoint.com/:v:/g/personal/j_ga
 
 Semana 2: Link de Video
 
+### Wireframes
+[Figma](https://www.figma.com/design/vePjJz42TqJJiCeTMeb31C/Vinilos---APP?node-id=0-1&t=p7oiIgpjznXZ9LOH-1)
+
 ### Retrospectiva
