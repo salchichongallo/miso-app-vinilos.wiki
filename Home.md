@@ -9,7 +9,7 @@
 # Acuerdos
 [Acuerdos de flujo de trabajo](https://github.com/salchichongallo/miso-app-vinilos/wiki/Acuerdos)
 
-# Inseption
+# Inception
 [Más información](https://github.com/salchichongallo/miso-app-vinilos/wiki/Inception)
 
 # Sprint 1
