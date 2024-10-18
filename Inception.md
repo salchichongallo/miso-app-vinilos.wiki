@@ -12,9 +12,9 @@
 | [HU15](HU15)         | Agregar un álbum a un artista     |    Como coleccionista quiero agregar un álbum a un artista para actualizar su información.                                                         | Alejandro Bogotá| Jaime Gallo |
 
 ### Evidencias de reunión
-Semana 1: [Link Video S1](https://uniandes-my.sharepoint.com/:v:/g/personal/j_galindop_uniandes_edu_co/EXuF3UafwJtPtoKRVQM8wE4BLR_PW23SoTwzDdFjtQo8cg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=Z3Axwn)
+Semana 1: [Link Video S1](https://uniandes-my.sharepoint.com/:v:/g/personal/j_galindop_uniandes_edu_co/EXuF3UafwJtPtoKRVQM8wE4BLR_PW23SoTwzDdFjtQo8cg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=Fo9rLf)
 
-Semana 2: [Link Video S2](https://uniandes-my.sharepoint.com/:v:/g/personal/j_galindop_uniandes_edu_co/EbC4PsCACo9Cj1lNwp0pjVMBwlnpm2Omw5h76qbyS_Zyuw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=CQaUKL)
+Semana 2: [Link Video S2](https://uniandes-my.sharepoint.com/:v:/g/personal/j_galindop_uniandes_edu_co/EbC4PsCACo9Cj1lNwp0pjVMBwlnpm2Omw5h76qbyS_Zyuw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=yjk6df)
 
 ### Wireframes
 [Figma](https://www.figma.com/design/vePjJz42TqJJiCeTMeb31C/Vinilos---APP?node-id=0-1&t=p7oiIgpjznXZ9LOH-1)
