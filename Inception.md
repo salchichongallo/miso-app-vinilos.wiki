@@ -20,7 +20,7 @@ Semana 2: [Link Video S2](https://uniandes-my.sharepoint.com/:v:/g/personal/j_ga
 [Figma](https://www.figma.com/design/vePjJz42TqJJiCeTMeb31C/Vinilos---APP?node-id=0-1&t=p7oiIgpjznXZ9LOH-1)
 
 ### Retrospectiva
-Retrospectiva Inceptcion: [Link Video](https://uniandes-my.sharepoint.com/:v:/g/personal/j_galindop_uniandes_edu_co/EeVps-VXBY1LpJmON8O19DQBOd1Yoi9ETM2qFu0PSRd_Xg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=tjFNrT)
+Retrospectiva Inception: [Link Video](https://uniandes-my.sharepoint.com/:v:/g/personal/j_galindop_uniandes_edu_co/EeVps-VXBY1LpJmON8O19DQBOd1Yoi9ETM2qFu0PSRd_Xg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=tjFNrT)
 
 ## Retrospectiva Daki
 ![image](https://github.com/user-attachments/assets/fd23193c-422c-40f6-bb0b-ef7be7f0f484)
