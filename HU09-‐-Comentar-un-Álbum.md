@@ -21,12 +21,14 @@
 | Sección de lista de comentario de álbum | ![image](https://github.com/user-attachments/assets/18c322cd-5da0-4f78-83b1-90153e84ef40) |
 | Modal de ingreso de comentario | ![image](https://github.com/user-attachments/assets/8934e1e6-b7a1-48bd-8222-c9c2b687194b) |
 | Mensaje de éxito de comentario | ![image](https://github.com/user-attachments/assets/3b0ae4e5-96b6-467d-932a-81a7d9d9e6e1) |
+| Mensajes de errores de comentario | ![image](https://github.com/user-attachments/assets/1a872fc8-c1a8-4398-b6a5-b04155f069b4)|
+
 | Autor                   | Luis Alejandro Bogotá   | 
 
 ### Revisión
 | Criterio      | Comentario       | Realizado por |
 |---------------|------------------|---------------|
-| Completo      | La historia no es completa; agregaría un screenshot del mensaje de error durante la publicación. | Jaime Gallo |
+| Completo      | La historia no es completa; agregaría un screenshot del mensaje de error durante la publicación. **Corregido, se añaden mensajes de flujo cuando hay mensajes de error en la publicación de comentarios** | Jaime Gallo |
 | Consistente   | La historia es consistente. | Jaime Gallo |
 | Negociable    | La historia es negociable, pues se pueden ajusta detalles durante su implementación. | Jaime Gallo |
 | Valiosa       | La historia genera valor para el negocio. | Jaime Gallo |
