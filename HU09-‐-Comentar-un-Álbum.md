@@ -26,10 +26,10 @@
 ### Revisión
 | Criterio      | Comentario       | Realizado por |
 |---------------|------------------|---------------|
-| Completo      |   |      |
-| Consistente   |   |        |
-| Negociable    |   |       |
-| Valiosa       |   |        |
-| Estimable     |   |      |
-| Pequeña       |    |      |
-| Comprobable   |   |        |
+| Completo      | La historia no es completa; agregaría un screenshot del mensaje de error durante la publicación. | Jaime Gallo |
+| Consistente   | La historia es consistente. | Jaime Gallo |
+| Negociable    | La historia es negociable, pues se pueden ajusta detalles durante su implementación. | Jaime Gallo |
+| Valiosa       | La historia genera valor para el negocio. | Jaime Gallo |
+| Estimable     | La historia contiene suficiente información para estimarla. | Jaime Gallo |
+| Pequeña       | La historia es lo suficientemente pequeña para trabajarse durante una iteración. | Jaime Gallo |
+| Comprobable   | Cada uno de los criterios de aceptación son comprobables. | Jaime Gallo |
