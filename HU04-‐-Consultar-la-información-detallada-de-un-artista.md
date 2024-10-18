@@ -20,10 +20,10 @@
 
 | Criterio    | Comentario | Realizado por |
 |-------------|------------|---------------|
-| Completo    |  |  |
-| Consistente |  |  |
-| Negociable  |  |  |
-| Valiosa     |  |  |
-| Estimable   |  |  |
-| Pequeña     |  |  |
-| Comprobable |  |  |
+| Completo    | La historia está completa ya que cumple con criterios para desarrollarse. | Jhorman Galindo |
+| Consistente | La historia es consistente. |  |
+| Negociable  | La historia es negociable ya que define bien los aspectos que mostrará el detalle del artista. | Jhorman Galindo |
+| Valiosa     | La historia es valiosa ya que permite a los usuarios acceder a más información del artista. |  Jhorman Galindo |
+| Estimable   | La historia contiene suficiente información para estimarla. |   Jhorman Galindo |
+| Pequeña     | La historia es lo suficiente pequeña para trabajarse durante una iteración. |  Jhorman Galindo |
+| Comprobable | Los criterios de aceptación son claros y específicos, lo que facilita la creación de pruebas para verificar que la funcionalidad se ha implementado correctamente |   Jhorman Galindo |
