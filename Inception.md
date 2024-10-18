@@ -21,3 +21,11 @@ Semana 2: [Link Video S2](https://uniandes-my.sharepoint.com/:v:/g/personal/j_ga
 
 ### Retrospectiva
 Retrospectiva Inceptcion: [Link Video](https://uniandes-my.sharepoint.com/:v:/g/personal/j_galindop_uniandes_edu_co/EeVps-VXBY1LpJmON8O19DQBOd1Yoi9ETM2qFu0PSRd_Xg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=tjFNrT)
+
+## Retrospectiva Daki
+![image](https://github.com/user-attachments/assets/fd23193c-422c-40f6-bb0b-ef7be7f0f484)
+
+## Compromisos de Retrospectiva 1
+1. Buscar recursos adicionales y compartirlos con el equipo para mejorar en lenguaje Kotlin
+2. Mantener comunicación constante de tareas
+3. Distribuir de tareas dando conocer habilidades de conocimiento y mejor panoráma para no solapar trabajo grupal
