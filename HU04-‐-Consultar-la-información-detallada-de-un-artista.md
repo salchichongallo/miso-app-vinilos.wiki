@@ -21,7 +21,7 @@
 | Criterio    | Comentario | Realizado por |
 |-------------|------------|---------------|
 | Completo    | La historia está completa ya que cumple con criterios para desarrollarse. | Jhorman Galindo |
-| Consistente | La historia es consistente. |  |
+| Consistente | La historia es consistente. | Jhorman Galindo |
 | Negociable  | La historia es negociable ya que define bien los aspectos que mostrará el detalle del artista. | Jhorman Galindo |
 | Valiosa     | La historia es valiosa ya que permite a los usuarios acceder a más información del artista. |  Jhorman Galindo |
 | Estimable   | La historia contiene suficiente información para estimarla. |   Jhorman Galindo |
