@@ -16,6 +16,7 @@
 || El usuario debe poder ver las _estrellas_ asignadas como calificación al comentario |
 || Si ocurre un error en la publicación, se debe mostrar un mensaje de error: _Error al publicar el comentario, inténtelo de nuevo_ |
 | Mockups | | 
+| Navegación a sección de álbumes| ![image](https://github.com/user-attachments/assets/885a3865-332d-4f45-aa00-b223694c40bd) |
 |Vista de ingreso detalle de álbum|  ![image](https://github.com/user-attachments/assets/f61d98ba-620e-457f-b5f8-993050238894) |
 | Sección de lista de comentario de álbum | ![image](https://github.com/user-attachments/assets/18c322cd-5da0-4f78-83b1-90153e84ef40) |
 | Modal de ingreso de comentario | ![image](https://github.com/user-attachments/assets/8934e1e6-b7a1-48bd-8222-c9c2b687194b) |
