@@ -19,6 +19,9 @@ Semana 2: [Link Video S2](https://uniandes-my.sharepoint.com/:v:/g/personal/j_ga
 ### Wireframes
 [Figma](https://www.figma.com/design/vePjJz42TqJJiCeTMeb31C/Vinilos---APP?node-id=0-1&t=p7oiIgpjznXZ9LOH-1)
 
+### Prototipo (Navegación)
+--
+
 ### Retrospectiva
 Retrospectiva Inception: [Link Video](https://uniandes-my.sharepoint.com/:v:/g/personal/j_galindop_uniandes_edu_co/EeVps-VXBY1LpJmON8O19DQBOd1Yoi9ETM2qFu0PSRd_Xg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=tjFNrT)
 
