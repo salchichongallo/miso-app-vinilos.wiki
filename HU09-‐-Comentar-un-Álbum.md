@@ -4,7 +4,7 @@
 | Puntos de HU | 5 |
 | Descripción             |    **Como** coleccionista **quiero** comentar un álbum **para** dar a conocer mi opinión    | 
 | Criterios de aceptación |  |
-|| El usuario debe poder ver un formulario con un campo de área de texto para ingresar su comentario cuando acceda a la sección de comentarios de un álbum con el botón de la sección para agregar un comentario en la parte superior derecha del _detalle del álbum_ |
+|| El usuario debe poder ver un formulario con un campo de área de texto para ingresar su comentario cuando acceda a la _sección de comentarios _ de un álbum con el _botón de la sección para agregar un comentario_ en la parte _superior derecha_ del _detalle del álbum_ |
 || El formulario de comentario contredrá una sección del usuario que realiza el comentario, las estrellas que desea asignar al comentario y el cuadro de texto para realizar el comentario |
 || Si el comentario excede una longitud definida (500 caracteres), se debe mostrar un mensaje de error indicando el límite de caracteres: _El comentario supera el límite de caracteres (500)_ |
 || Si el usuario no selecciona las estrellas de calificación deberá salir un mensaje de: _Seleccione la calificación por número de estrellas_ |
@@ -13,15 +13,14 @@
 || El botón de _Comentar_ y _Cancelar_ se encontrarán en las sección inferior del área del comentario a publicar |
 || Al enviar el comentario, se debe mostrar un mensaje de confirmación de éxito: _Comentario publicado correctamente_ |
 || El comentario debe aparecer inmediatamente en la lista de comentarios debajo del álbum al enviarse y registrarse de manera correcta |
-|| El usuario debe poder ver la fecha en que el comentario fue publicado: _2024-10-13_ |
 || El usuario debe poder ver las _estrellas_ asignadas como calificación al comentario |
 || Si ocurre un error en la publicación, se debe mostrar un mensaje de error: _Error al publicar el comentario, inténtelo de nuevo_ |
-|| En la parte infeior, de la lista de comentarios, deberá aparecer un botón de _Ver más comentarios_|
-|| El botón _Ver más comentarios_ desplegará más comentarios que se hayan hecho sobre el albúm (3)|
-|| En caso de no existir más comentarios el botón _Ver más comentarios_ no aparecerá|
 | Mockups | | 
-| | ![image](https://github.com/user-attachments/assets/684aed78-0a40-43bf-872b-fa113ee9cd79)|
-| | ![image](https://github.com/user-attachments/assets/8a68d736-3348-4ece-8eb0-9c8397c3cbd5)|
+|Vista de ingreso detalle de álbum|  ![image](https://github.com/user-attachments/assets/f61d98ba-620e-457f-b5f8-993050238894) |
+| Sección de lista de comentario de álbum | ![image](https://github.com/user-attachments/assets/18c322cd-5da0-4f78-83b1-90153e84ef40) |
+| Modal de ingreso de comentario | ![image](https://github.com/user-attachments/assets/8934e1e6-b7a1-48bd-8222-c9c2b687194b) |
+| Mensaje de éxito de comentario | ![image](https://github.com/user-attachments/assets/3b0ae4e5-96b6-467d-932a-81a7d9d9e6e1) |
+
 | Autor                   | Luis Alejandro Bogotá   | 
 
 ### Revisión
