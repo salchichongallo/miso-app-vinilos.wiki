@@ -25,10 +25,10 @@
 
 | Criterio    | Comentario | Realizado por |
 |-------------|------------|---------------|
-| Completo    |  |  |
-| Consistente |  |  |
-| Negociable  |  |  |
-| Valiosa     |  |  |
-| Estimable   |  |  |
-| Pequeña     |  |  |
-| Comprobable |  |  |
+| Completo    | La HU se presenta como completa y detalla los elementos necesarios |  Luis Alejandro Bogotá |
+| Consistente | La HU es consistente según criterios y flujos de navación claros así como posibles casos de error |  Luis Alejandro Bogotá |
+| Negociable  | La HU es negociable para ajustar parámetros y características necesarias |  Luis Alejandro Bogotá |
+| Valiosa     | LA HU es valiosa ya que presenta uno de los elementos requeridos por producto y es requerida para unas funcionalidades |  Luis Alejandro Bogotá |
+| Estimable   | La HU es estimable y puede dividir por tareas de trabajo de manera correcta |  Luis Alejandro Bogotá |
+| Pequeña     | La HU es pequeña y desarrollable dentro de un Sprint |  Luis Alejandro Bogotá |
+| Comprobable | La HU es comprobable ya que proporciona criterios claros de aceptación que se ajustan a las pruebas a desarrollar |  Luis Alejandro Bogotá |
