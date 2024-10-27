@@ -12,4 +12,18 @@
 ## Evidencias de reunión
 Semana 3: [Link Video S3](https://uniandes-my.sharepoint.com/:v:/g/personal/j_galindop_uniandes_edu_co/EUbfeNJAwhpAn4bEgMQs71YB5MSNBQ-QaJflFqKGDyEjVQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=WvaLXy)
 
+## Arquitectura
+
+### Diagrama de componentes
+<img width="623" alt="image" src="https://github.com/user-attachments/assets/28f8b7db-f850-4587-8550-c9da843e5cd4">
+
+### Diagrama de paquetes
+<img width="563" alt="image" src="https://github.com/user-attachments/assets/7b22f5e8-33b8-481b-973c-15c0d2fc7049">
+
+### Diagrama de clases para álbum
+<img width="1036" alt="image" src="https://github.com/user-attachments/assets/695a030e-716b-4642-ae84-2c721beaa223">
+
+### Diagrama de clases para tracks
+<img width="680" alt="image" src="https://github.com/user-attachments/assets/167c57c6-0d67-48bb-a648-54e50918db34">
+
 Semana 4:
