@@ -34,5 +34,14 @@ Semana 4: [Link Video S4](https://uniandes-my.sharepoint.com/:v:/g/personal/j_ga
 [estrategia-pruebas.pdf](https://github.com/user-attachments/files/17607282/estrategia-pruebas.pdf)
 
 ### Resultado de pruebas
-- Pruebas Manuales: 
-- Pruebas E2E Automatizadas
+
+#### Pruebas Manuales
+
+#### Pruebas E2E Automatizadas
+
+Resultados de ejecución:
+
+![image](https://github.com/user-attachments/assets/411adf1e-6970-4c0d-9db1-07f752753cbb)
+
+Evidencia de ejecución:
+
