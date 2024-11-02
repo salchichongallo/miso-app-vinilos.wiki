@@ -18,7 +18,7 @@ Semana 4: [Link Video S4](https://uniandes-my.sharepoint.com/:v:/g/personal/j_ga
 ## Arquitectura
 
 ### Diagrama de componentes
-<img width="623" alt="image" src="https://github.com/user-attachments/assets/b2d8c1ff-fdb9-4718-acdf-5c80ff148c2b">
+<img width="623" alt="image" src="https://github.com/user-attachments/assets/3b924ca2-9660-41dd-949a-8e4be1d30692">
 
 ### Diagrama de paquetes
 <img width="563" alt="image" src="https://github.com/user-attachments/assets/7b22f5e8-33b8-481b-973c-15c0d2fc7049">
