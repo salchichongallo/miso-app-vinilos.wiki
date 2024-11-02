@@ -36,6 +36,7 @@ Semana 4: [Link Video S4](https://uniandes-my.sharepoint.com/:v:/g/personal/j_ga
 ### Resultado de pruebas
 
 #### Pruebas Manuales
+[Videos de pruebas manuales](https://uniandes-my.sharepoint.com/:f:/g/personal/l_bogotab_uniandes_edu_co/EgpNOY027zFCq3hb5MEGxhYBhsR2JyqL_hTWJRaQaXanHQ?e=FOBRR5)
 
 #### Pruebas E2E Automatizadas
 Para las pruebas Automatizadas E2E de Kotlin, hemos usado la librería de Compose y JUnit basandonos en la siguiente documentación: [Documentación Pruebas Compose](https://developer.android.com/develop/ui/compose/testing?hl=es-419)
