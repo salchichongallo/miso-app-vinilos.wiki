@@ -30,6 +30,5 @@ Semana 4: [Link Video S4](https://uniandes-my.sharepoint.com/:v:/g/personal/j_ga
 <img width="680" alt="image" src="https://github.com/user-attachments/assets/167c57c6-0d67-48bb-a648-54e50918db34">
 
 ## Estrategia de pruebas sprint 1
-[estrategia-pruebas.pdf](https://github.com/user-attachments/files/17594262/estrategia-pruebas.pdf)
 
-
+[estrategia-pruebas.pdf](https://github.com/user-attachments/files/17607282/estrategia-pruebas.pdf)
