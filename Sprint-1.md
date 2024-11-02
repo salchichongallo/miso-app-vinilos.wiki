@@ -44,8 +44,7 @@ Resultados de ejecución:
 
 ![image](https://github.com/user-attachments/assets/411adf1e-6970-4c0d-9db1-07f752753cbb)
 
-Evidencia de ejecución:
-[Video](google.com)
+Evidencia de ejecución: [Video Pruebas Sprint 1](https://uniandes-my.sharepoint.com/:v:/g/personal/j_galindop_uniandes_edu_co/EUe9kMOaqG1Gl81hDTkKJPUBrAWONdlnsNODQ9w812jyYQ?e=kevXAx&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 
 ## Release Sprint 1
 [Release download](https://github.com/salchichongallo/miso-app-vinilos/releases/tag/v1.1.0)
