@@ -46,3 +46,6 @@ Resultados de ejecución:
 
 Evidencia de ejecución:
 [Video](google.com)
+
+## Release Sprint 1
+[Release download](https://github.com/salchichongallo/miso-app-vinilos/releases/tag/v1.1.0)
