@@ -52,4 +52,8 @@ Evidencia de ejecución: [Video Pruebas Sprint 1](https://uniandes-my.sharepoint
 Para el sprint 1 no se reportaron incidentes relacionados las historias de usuario desarrolladas en el mismo.
 
 ## Release Sprint 1
-[Release download](https://github.com/salchichongallo/miso-app-vinilos/releases/tag/v1.1.0)
+Puedes encontrar el release con toda la información del Sprint 1 en el siguiente enlace:
+[Release Download](https://github.com/salchichongallo/miso-app-vinilos/releases/tag/v1.1.0)
+
+Si deseas descargar el APK directamente, puede hacerlo en el siguiente enlace:
+[APK Download](https://github.com/salchichongallo/miso-app-vinilos/releases/download/v1.1.0/app-debug.apk)
