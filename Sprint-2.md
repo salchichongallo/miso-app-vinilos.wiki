@@ -9,3 +9,7 @@
 ## Tareas
 
 [Ver tareas de sprint 2 en tablero](https://github.com/users/salchichongallo/projects/4/views/5?filterQuery=milestone%3A%22Sprint+2%22)
+
+## Evidencias de reunión
+Semana 5: [Video S5](https://uniandes-my.sharepoint.com/:v:/g/personal/j_galindop_uniandes_edu_co/EU95OrwTM7FJmrbS4pxOfeQBs6T7HfKHHPeQM30moQIqGw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=HvGZef)
+Semana 6:
