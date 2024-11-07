@@ -17,3 +17,5 @@ Semana 6:
 
 ## Retrospectiva Sprint 1
 Video Retrospectiva: [Video Retrospectiva Sprint 1](https://uniandes-my.sharepoint.com/:v:/g/personal/j_galindop_uniandes_edu_co/EWbz6TSEF1BEuQFXfaWc8B4BiMFp26uF5dp7hS76em72Eg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=YcG3Yv)
+
+![image](https://github.com/user-attachments/assets/e7b0f6dd-94bb-4633-b9d9-a9f9bce7f285)
