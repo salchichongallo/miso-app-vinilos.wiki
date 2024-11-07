@@ -19,3 +19,12 @@ Semana 6:
 Video Retrospectiva: [Video Retrospectiva Sprint 1](https://uniandes-my.sharepoint.com/:v:/g/personal/j_galindop_uniandes_edu_co/EWbz6TSEF1BEuQFXfaWc8B4BiMFp26uF5dp7hS76em72Eg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=YcG3Yv)
 
 ![image](https://github.com/user-attachments/assets/e7b0f6dd-94bb-4633-b9d9-a9f9bce7f285)
+
+## Burn Down Chart
+![image](https://github.com/user-attachments/assets/cdd47a13-fc71-4b6c-b2df-0806765286ee)
+
+La gráfica muestra la distribución y el avance en la entrega de puntos de historias de usuario (HU) a lo largo de las semanas, con un total de 32 puntos planificados para el proyecto. En la fase de Inception, se definieron los requisitos y se hizo la planificación general del proyecto. Durante la primera semana del Sprint 1, se asignaron dos historias de usuario prioritarias: HU01: Consultar catálogo de álbumes y HU02: Consultar la información detallada de un álbum, cada una con un valor de 3 puntos, acumulando un total de 6 puntos para el sprint.
+
+En la primera semana del Sprint 1 (Semana S3), el equipo logró un buen avance en ambas historias, y al finalizar la segunda semana de este sprint (S4), ambas historias de usuario estaban completas, cumpliendo con lo planeado. Esto se refleja en la gráfica, donde la línea real de puntos completados se mantiene cercana o coincidente con la línea prevista para este sprint, lo que indica que el equipo mantuvo el ritmo esperado.
+
+La gráfica en conjunto sugiere que el equipo ha sido efectivo en su capacidad de cumplir con los puntos de historia planificados para cada sprint, aunque con pequeños ajustes en el camino. Esto demuestra que el equipo se adaptó bien a los cambios y mejoró su ritmo de entrega, logrando completar todos los puntos de historia al finalizar el proyecto.
