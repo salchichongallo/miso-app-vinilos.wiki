@@ -28,3 +28,21 @@ La gráfica muestra la distribución y el avance en la entrega de puntos de hist
 En la primera semana del Sprint 1 (Semana S3), el equipo logró un buen avance en ambas historias, y al finalizar la segunda semana de este sprint (S4), ambas historias de usuario estaban completas, cumpliendo con lo planeado. Esto se refleja en la gráfica, donde la línea real de puntos completados se mantiene cercana o coincidente con la línea prevista para este sprint, lo que indica que el equipo mantuvo el ritmo esperado.
 
 La gráfica en conjunto sugiere que el equipo ha sido efectivo en su capacidad de cumplir con los puntos de historia planificados para cada sprint, aunque con pequeños ajustes en el camino. Esto demuestra que el equipo se adaptó bien a los cambios y mejoró su ritmo de entrega, logrando completar todos los puntos de historia al finalizar el proyecto.
+
+## Arquitectura
+
+### Diagrama de componentes
+<img width="1040" alt="image" src="https://github.com/user-attachments/assets/d5f26743-51b4-445d-b5bb-f197a5e7ac89">
+
+### Diagrama de paquetes
+<img width="588" alt="image" src="https://github.com/user-attachments/assets/4f6062c0-2344-438f-9a35-005a86f83c45">
+
+### Diagrama de clases para artistas
+<img width="953" alt="image" src="https://github.com/user-attachments/assets/95ed8b07-adaa-49e4-a30c-73e8cd33caba">
+
+### Diagrama de clases para tracks
+<img width="1011" alt="image" src="https://github.com/user-attachments/assets/047a2610-93fd-40d1-8f7a-6451f39cc159">
+
+### Diagrama de clases para comentarios
+<img width="1166" alt="image" src="https://github.com/user-attachments/assets/e72148ee-350f-4e5c-bc43-62b49043fa2e">
+
