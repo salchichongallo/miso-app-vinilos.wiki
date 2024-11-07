@@ -40,7 +40,7 @@ La gráfica en conjunto sugiere que el equipo ha sido efectivo en su capacidad d
 ### Diagrama de clases para artistas
 <img width="953" alt="image" src="https://github.com/user-attachments/assets/95ed8b07-adaa-49e4-a30c-73e8cd33caba">
 
-### Diagrama de clases para tracks
+### Diagrama de clases para canciones (tracks)
 <img width="1011" alt="image" src="https://github.com/user-attachments/assets/047a2610-93fd-40d1-8f7a-6451f39cc159">
 
 ### Diagrama de clases para comentarios
