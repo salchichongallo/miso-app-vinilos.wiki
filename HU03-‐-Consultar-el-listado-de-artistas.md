@@ -11,7 +11,7 @@
 | | 4. El listado de artistas se visualiza de acuerdo al mockup |
 | | 5. Cada ítem de artista debe mostrar la imagen, nombre y descripción |
 | | 6. La descripción debe limitarse a 2 líneas |
-| | 7. Si la descripción supera las 2 líneas, deben reemplazarse los 3 últimos caractéres por los caracteres "..." y conservar las 2 líneas |
+| | 7. Si la descripción supera las 2 líneas, deben reemplazarse los 3 últimos caracteres por los caracteres "..." y conservar las 2 líneas |
 | | 8. En caso de no haber artistas, mostrar el mensaje "No hay artistas disponibles" como se indica en el mockup |
 | | 9. En caso de no haber artistas, se muestra la opción "Intentar de nuevo" que permite volver a cargar el listado |
 | Mockups | Opción de listado de artista en menú de navegación <br /> <img width="396" src="https://github.com/user-attachments/assets/634e3d52-3892-462b-9cfd-b59cf2f12937" /> |
