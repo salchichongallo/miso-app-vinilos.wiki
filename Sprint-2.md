@@ -46,3 +46,11 @@ La gráfica en conjunto sugiere que el equipo ha sido efectivo en su capacidad d
 ### Diagrama de clases para comentarios
 <img width="1166" alt="image" src="https://github.com/user-attachments/assets/e72148ee-350f-4e5c-bc43-62b49043fa2e">
 
+## Avances semana 5
+
+- Implementación de HU03 - Listar artistas
+- Implementación de HU08 - Asociar track a un álbum
+- Actualizados diagramas de arquitectura para el sprint
+- Se adjunta en wiki retrospectiva de sprint 1
+- Se genera el release. [Ver release.](https://github.com/salchichongallo/miso-app-vinilos/releases/tag/v1.2.0)
+- Descargar [APK v1.2.0](https://github.com/salchichongallo/miso-app-vinilos/releases/download/v1.2.0/app-debug.apk)
