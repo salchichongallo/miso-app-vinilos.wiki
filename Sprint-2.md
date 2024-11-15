@@ -44,7 +44,7 @@ La gráfica en conjunto sugiere que el equipo ha sido efectivo en su capacidad d
 <img width="1011" alt="image" src="https://github.com/user-attachments/assets/047a2610-93fd-40d1-8f7a-6451f39cc159">
 
 ### Diagrama de clases para comentarios
-<img width="1166" alt="image" src="https://github.com/user-attachments/assets/e72148ee-350f-4e5c-bc43-62b49043fa2e">
+<img width="1091" alt="image" src="https://github.com/user-attachments/assets/c4bc8c38-8e8e-4ae2-9e13-2ee9795d4592">
 
 ## Avances semana 5
 
