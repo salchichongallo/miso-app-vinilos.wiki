@@ -53,6 +53,12 @@ La gráfica en conjunto sugiere que el equipo ha sido efectivo en su capacidad d
 ## Estrategia de pruebas Sprint 2
 [estrategia-pruebas - sprint 2.pdf](https://github.com/user-attachments/files/17787088/estrategia-pruebas.-.sprint.2.pdf)
 
+### Evidencias pruebas Manuales
+Link: 
+
+### Evidencia pruebas Automatizadas
+Link:
+
 ## Avances semana 5
 
 - Implementación de HU03 - Listar artistas
