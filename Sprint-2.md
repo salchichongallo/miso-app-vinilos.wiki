@@ -57,7 +57,7 @@ La gráfica en conjunto sugiere que el equipo ha sido efectivo en su capacidad d
 Link: 
 
 ### Evidencia pruebas Automatizadas
-Link:
+Link: [Video](https://uniandes-my.sharepoint.com/:v:/g/personal/lj_barrios_uniandes_edu_co/ESrMDgJrnOdDq2hnM48ILtIBI32x0aqeXbx_RJeMMkRVcw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=FmR1Kc)
 
 ## Avances semana 5
 
