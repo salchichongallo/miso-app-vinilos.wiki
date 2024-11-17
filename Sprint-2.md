@@ -61,6 +61,7 @@ Link: [Video](https://uniandes-my.sharepoint.com/:v:/g/personal/lj_barrios_unian
 
 ![image](https://github.com/user-attachments/assets/356adfbf-8efb-4f85-bc1f-62a76c620b61)
 
+Nota: No se reportan errores de las 5 HU implementadas para este Sprint 2
 
 ## Avances semana 5
 
