@@ -65,7 +65,7 @@ Nota: No se reportan errores de las 5 HU implementadas para este Sprint 2
 
 ## Micro optimizaciones
 
-[estrategia-pruebas - sprint 2.pdf](https://github.com/user-attachments/files/17792903/estrategia-pruebas.-.sprint.2.pdf)
+[estrategia-pruebas - sprint 2.pdf](https://github.com/user-attachments/files/17792907/estrategia-pruebas.-.sprint.2.pdf)
 
 ## Avances semana 5
 
