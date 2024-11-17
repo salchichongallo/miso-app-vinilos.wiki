@@ -59,6 +59,9 @@ Link: [Video](https://uniandes-my.sharepoint.com/:v:/g/personal/j_galindop_unian
 ### Evidencia pruebas Automatizadas
 Link: [Video](https://uniandes-my.sharepoint.com/:v:/g/personal/lj_barrios_uniandes_edu_co/ESrMDgJrnOdDq2hnM48ILtIBI32x0aqeXbx_RJeMMkRVcw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=FmR1Kc)
 
+![image](https://github.com/user-attachments/assets/356adfbf-8efb-4f85-bc1f-62a76c620b61)
+
+
 ## Avances semana 5
 
 - Implementación de HU03 - Listar artistas
