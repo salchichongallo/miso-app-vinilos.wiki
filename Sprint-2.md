@@ -63,6 +63,11 @@ Link: [Video](https://uniandes-my.sharepoint.com/:v:/g/personal/lj_barrios_unian
 
 Nota: No se reportan errores de las 5 HU implementadas para este Sprint 2
 
+## Micro optimizaciones
+
+Documento: [microoptimizaciones-sprint2.pdf](https://github.com/user-attachments/files/17792860/microoptimizaciones-sprint2.pdf)
+
+
 ## Avances semana 5
 
 - Implementación de HU03 - Listar artistas
