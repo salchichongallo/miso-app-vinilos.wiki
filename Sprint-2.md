@@ -75,3 +75,10 @@ Nota: No se reportan errores de las 5 HU implementadas para este Sprint 2
 - Se adjunta en wiki retrospectiva de sprint 1
 - Se genera el release. [Ver release.](https://github.com/salchichongallo/miso-app-vinilos/releases/tag/v1.2.0)
 - Descargar [APK v1.2.0](https://github.com/salchichongallo/miso-app-vinilos/releases/download/v1.2.0/app-debug.apk)
+
+## Entrega final sprint 2 (semana 5 y 6)
+- Implementación de HU08 - Asociar tracks con un álbum
+- Implementación de HU09 - Comentar un álbum
+- Actualizados diagramas de arquitectura para el sprint
+- Se genera el release. [Ver release.](https://github.com/salchichongallo/miso-app-vinilos/releases/tag/v2.0.0)
+- Descargar [APK v2.0.0](https://github.com/salchichongallo/miso-app-vinilos/releases/download/v2.0.0/app-debug.apk)
