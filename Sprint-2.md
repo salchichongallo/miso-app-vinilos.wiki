@@ -51,7 +51,8 @@ La gráfica en conjunto sugiere que el equipo ha sido efectivo en su capacidad d
 <img width="243" alt="image" src="https://github.com/user-attachments/assets/97bcb672-7ebe-484c-8bf8-cac5700b7362">
 
 ## Estrategia de pruebas Sprint 2 (En ella se encuentra el análisis de desempeño)
-[estrategia-pruebas - sprint 2.pdf](https://github.com/user-attachments/files/17787088/estrategia-pruebas.-.sprint.2.pdf)
+[estrategia-pruebas - sprint 2.pdf](https://github.com/user-attachments/files/17792969/estrategia-pruebas.-.sprint.2.pdf)
+
 
 ### Evidencias pruebas Manuales
 Link: [Video](https://uniandes-my.sharepoint.com/:v:/g/personal/j_galindop_uniandes_edu_co/Ed1bjBnvjZdNlybpJBluGSEBavYoLiTbcuKNRTIDgjez_Q?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=cApTZc)
@@ -65,7 +66,7 @@ Nota: No se reportan errores de las 5 HU implementadas para este Sprint 2
 
 ## Micro optimizaciones
 
-[estrategia-pruebas - sprint 2.pdf](https://github.com/user-attachments/files/17792907/estrategia-pruebas.-.sprint.2.pdf)
+Documento: [microoptimizaciones-sprint2.pdf](https://github.com/user-attachments/files/17792860/microoptimizaciones-sprint2.pdf)
 
 ## Avances semana 5
 
