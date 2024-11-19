@@ -34,4 +34,3 @@ Semana 8:
 
 ![image](https://github.com/user-attachments/assets/b957beba-ed4b-4663-98b9-46e19b4db332)
 
-Semana 8: 
