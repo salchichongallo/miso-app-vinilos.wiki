@@ -14,4 +14,22 @@
 ## Evidencias de reunión
 Semana 7: [Video S7](https://uniandes-my.sharepoint.com/:v:/g/personal/j_galindop_uniandes_edu_co/ER5ngkWMJS1Pk2DWUX3rOfsBSxYBXv_jvAH0l3CMwUDouA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=5Ucz1w)
 
+## Arquitectura
+
+### Diagrama de paquetes
+
+![image](https://github.com/user-attachments/assets/fa521ee9-5266-413d-a8bd-c15a4f9bb9dd)
+
+### Diagrama de componentes
+
+![image](https://github.com/user-attachments/assets/29259387-12ad-4fa1-aed1-487f909bde97)
+
+### Diagrama de clases para álbumes
+
+![image](https://github.com/user-attachments/assets/1eed8aeb-4007-49bf-b7a1-da1023dc3d3f)
+
+### Diagrama de clases para artistas
+
+![image](https://github.com/user-attachments/assets/b957beba-ed4b-4663-98b9-46e19b4db332)
+
 Semana 8: 
