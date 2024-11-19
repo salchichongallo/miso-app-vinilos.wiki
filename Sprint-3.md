@@ -12,6 +12,6 @@
 [Ver tareas de sprint 3 en tablero](https://github.com/users/salchichongallo/projects/4/views/5?filterQuery=milestone%3A%22Sprint+3%22+)
 
 ## Evidencias de reunión
-Semana 7: [Video S7]()
+Semana 7: [Video S7](https://uniandes-my.sharepoint.com/:v:/g/personal/j_galindop_uniandes_edu_co/ER5ngkWMJS1Pk2DWUX3rOfsBSxYBXv_jvAH0l3CMwUDouA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=5Ucz1w)
 
 Semana 8: 
