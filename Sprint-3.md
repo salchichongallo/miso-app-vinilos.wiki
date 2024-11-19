@@ -14,6 +14,8 @@
 ## Evidencias de reunión
 Semana 7: [Video S7](https://uniandes-my.sharepoint.com/:v:/g/personal/j_galindop_uniandes_edu_co/ER5ngkWMJS1Pk2DWUX3rOfsBSxYBXv_jvAH0l3CMwUDouA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=5Ucz1w)
 
+Semana 8:
+
 ## Arquitectura
 
 ### Diagrama de paquetes
