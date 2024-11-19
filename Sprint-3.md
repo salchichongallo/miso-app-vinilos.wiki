@@ -16,6 +16,12 @@ Semana 7: [Video S7](https://uniandes-my.sharepoint.com/:v:/g/personal/j_galindo
 
 Semana 8:
 
+## Retrospectiva Sprint 2
+Video Retrospectiva: [Video](https://uniandes-my.sharepoint.com/:v:/g/personal/j_galindop_uniandes_edu_co/EcjzF5KOYnNOtJizveC_NnQBDGyoyzqKNTwkyhoRH5ii6g?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=3gbJAY)
+
+![image](https://github.com/user-attachments/assets/0ae9e878-cff4-443d-8d65-0eeb981f43a5)
+
+
 ## Arquitectura
 
 ### Diagrama de paquetes
