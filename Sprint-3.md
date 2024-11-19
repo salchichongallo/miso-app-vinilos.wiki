@@ -28,7 +28,7 @@ Semana 8:
 
 ### Diagrama de clases para álbumes
 
-![image](https://github.com/user-attachments/assets/1eed8aeb-4007-49bf-b7a1-da1023dc3d3f)
+![image](https://github.com/user-attachments/assets/35530ac8-7bce-4b5f-a91e-e4f3460a97db)
 
 ### Diagrama de clases para artistas
 
