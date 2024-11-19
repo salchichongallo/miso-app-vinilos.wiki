@@ -11,3 +11,7 @@
 
 [Ver tareas de sprint 3 en tablero](https://github.com/users/salchichongallo/projects/4/views/5?filterQuery=milestone%3A%22Sprint+3%22+)
 
+## Evidencias de reunión
+Semana 7: [Video S7]()
+
+Semana 8: 
