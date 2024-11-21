@@ -38,6 +38,7 @@ Historia completada: HU09 (Comentar un álbum).
 Progreso: La pendiente del burndown se mantiene constante, lo que indica que el equipo continuó con el ritmo de trabajo esperado para cerrar el sprint en el tiempo estimado. Anexo a esto en esta semana se terminaron de realizar las actividades previstas, como las pruebas y micro optimizaciones del código.
 
 **Participación y responsabilidad del equipo**
+
 El comportamiento del equipo fue positivo, destacando lo siguiente:
 
 **Participación activa:** Los integrantes asignados contribuyeron con las actividades, mostrando compromiso y colaboración.
