@@ -66,9 +66,10 @@ El Sprint 2 del proyecto puede considerarse un éxito tanto en términos de entr
 
 ### Diagrama de clases para álbumes
 
-![image](https://github.com/user-attachments/assets/35530ac8-7bce-4b5f-a91e-e4f3460a97db)
+![image](https://github.com/user-attachments/assets/4313346d-a88d-444d-9c85-371806f32e7d)
 
 ### Diagrama de clases para artistas
 
-<img width="1195" alt="image" src="https://github.com/user-attachments/assets/3dd89246-8c78-4fb2-86df-f22e1ff309f2">
+![image](https://github.com/user-attachments/assets/f54c81a9-ff75-4368-9477-f7149eb21202)
+
 
