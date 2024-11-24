@@ -329,7 +329,19 @@ Las pruebas con TalkBack confirman que la mayoría de los elementos de la aplica
 No se genera ninguna sugerencia por parte del Inspecto Code
 
 
+## Avances semana 7
 
+- HU's en rama develop.
+- Implementación de HU04 - Consultar información detallada de Artistas.
+- Implementación de HU07 - Crear álbum.
+- Implementación de HU15 - Agregar álbum a un artista.
+- Actualizados diagramas de arquitectura para el sprint 3
+- Se adjunta en wiki retrospectiva de sprint 2
+- BurdownChart Sprint 2
+- Estrategia de pruebas y accesibilidad Sprint 3.
+- Resultados de accesibilidad.
+- Se genera el release. [Ver release.]()
+- Descargar [APK v1.2.0]()
 
 
 
