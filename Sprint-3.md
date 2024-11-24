@@ -314,6 +314,10 @@ Recomendaciones:
 ### **Conclusión**
 Las pruebas con TalkBack confirman que la mayoría de los elementos de la aplicación **Vinilos** son accesibles y descriptivos. Sin embargo, se detectaron áreas de mejora en las etiquetas de algunos elementos y en el tamaño de ciertas áreas táctiles. Se recomienda priorizar estas correcciones para cumplir plenamente con los estándares de accesibilidad.
 
+## **Inspector Code**
+![image](https://github.com/user-attachments/assets/78a57664-8b4c-481f-a6de-f088278cbbf3)
+
+No se genera ninguna sugerencia por parte del Inspecto Code
 
 
 
