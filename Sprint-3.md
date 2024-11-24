@@ -72,4 +72,220 @@ El Sprint 2 del proyecto puede considerarse un éxito tanto en términos de entr
 
 ![image](https://github.com/user-attachments/assets/f54c81a9-ff75-4368-9477-f7149eb21202)
 
+# Reporte de Accesibilidad
+
+Este reporte documenta los resultados de las pruebas de accesibilidad realizadas en la aplicación Vinilos, evaluando su conformidad con los estándares WCAG. Las pruebas, ejecutadas en un dispositivo Samsung Galaxy S23, incluyeron herramientas como Accessibility Test, TalkBack y Inspector Code, para validar la navegación, usabilidad y calidad técnica, identificando posibles barreras y áreas de mejora.
+
+## Accessibility Test  
+
+### Login
+![image](https://github.com/user-attachments/assets/4a7dd3e3-41b2-4532-bf94-187e68e03d72)
+![image](https://github.com/user-attachments/assets/d3388d6a-a1e8-4665-8479-ac657f1cf7df)
+
+No presenta sugerencias o fallos de accesibilidad
+
+### HU01 - Consultar catálogo de álbumes
+![image](https://github.com/user-attachments/assets/21bf9f35-1012-4eb3-814b-42d1458461aa)
+![image](https://github.com/user-attachments/assets/8b116e4a-8a4e-4976-be20-0072491d1e74)
+![image](https://github.com/user-attachments/assets/65159dfa-ddc2-42bc-a815-5a5f5ea2f170)
+![image](https://github.com/user-attachments/assets/ddcc04b5-9ee1-4723-8211-b6e914dabe54)
+
+**Sugerencias de Accesibilidad**: "Unexposed Text"
+
+Durante las pruebas realizadas con herramientas de accesibilidad, se detectaron elementos de texto no expuestos correctamente para su uso por herramientas como lectores de pantalla (e.g., TalkBack). Estas observaciones indican problemas que podrían afectar la experiencia de usuarios con discapacidades visuales. A continuación, se presentan las recomendaciones para solucionar estas incidencias:
+
+- **Identificar textos no accesibles:**
+  - Los textos visibles, como "rubén", "Buscando" o "AMERICA", deben estar asociados con etiquetas accesibles para que sean interpretados por lectores de pantalla.
+
+- **Añadir descripciones accesibles:**
+  - Implementar propiedades como `contentDescription` en Android o `aria-label` en tecnologías web para exponer el texto a herramientas de asistencia.
+
+- **Validar elementos interactivos:**
+  - Verificar que botones, imágenes y otros elementos interactivos incluyan descripciones relevantes que expliquen su propósito.
+
+- **Revisar la jerarquía de vistas:**
+  - Asegurarse de que los textos se encuentren correctamente ubicados en la estructura semántica de la interfaz.
+
+**Próximos pasos**:
+1. Revisar cada elemento identificado por la herramienta y confirmar su relevancia para la experiencia del usuario.
+2. Corregir el código para incluir las etiquetas de accesibilidad necesarias.
+3. Volver a ejecutar las pruebas para garantizar que los textos sean accesibles y correctamente interpretados.
+
+### HU02 - Consultar Información Detallada de un álbum
+![image](https://github.com/user-attachments/assets/0aabe7c2-72bf-4b58-87fe-04da99ca6349)
+![image](https://github.com/user-attachments/assets/f6af8122-8075-4ba2-9073-8dbd0bf43f7e)
+
+No se presentan sugerencias de accesibilidad
+
+### HU04 - Asociar tracks con un álbum
+![image](https://github.com/user-attachments/assets/e51cb3e5-be7b-4bbc-99d0-d51a5e4ae77f)
+![image](https://github.com/user-attachments/assets/8e3570e7-474f-43cd-993a-820f274c994c)
+![image](https://github.com/user-attachments/assets/2f1ae15a-ed19-443d-ba27-defbc19bb56c)
+
+**Sugerencias de Accesibilidad**: "Text Contrast"
+
+Durante las pruebas de accesibilidad, se identificó un problema de contraste insuficiente entre el texto y el fondo en el siguiente elemento:
+
+- **Elemento:** Coordenadas `[715, 1906] [870, 1963]`
+- **Problema:** El contraste entre el color del texto y el fondo no cumple con los estándares de **WCAG 2.1 (Nivel AA)**.
+
+**Recomendaciones**:
+1. Aumentar la relación de contraste para que cumpla con:
+   - **4.5:1** para texto normal.
+   - **3:1** para texto grande (18pt o 14pt en negrita).
+2. Verificar los nuevos valores de contraste usando herramientas como:
+   - **WebAIM Contrast Checker** o **Accessibility Scanner**.
+3. Implementar cambios en el diseño del texto o el fondo para mejorar la legibilidad.
+
+### HU03 - Consultar listado de Artistas
+![image](https://github.com/user-attachments/assets/e0b014e9-5e0e-43e0-ac81-4b95e434f417)
+![image](https://github.com/user-attachments/assets/dd052bff-6806-4f1e-81fb-f33549ae3af5)
+![image](https://github.com/user-attachments/assets/d574e33e-cb44-4ec4-8c3d-cf31298bdcb0)
+
+**Sugerencias de Accesibilidad**: "Item Descriptions"
+
+Durante las pruebas de accesibilidad, se detectó que múltiples elementos interactivos tienen la misma descripción, lo cual puede causar confusión para usuarios que utilizan herramientas de asistencia. A continuación, se presentan los detalles:
+
+- **Elemento:** Coordenadas `[372, 2067] [708, 2295]`
+- **Problema:** Varias descripciones duplicadas en elementos interactivos.
+
+**Recomendaciones**:
+1. Revisar las descripciones (`contentDescription` o `aria-label`) de los elementos identificados.
+2. Asegurar que cada elemento tenga una descripción única y clara que refleje su propósito específico.
+3. Validar los cambios con herramientas de accesibilidad como TalkBack o NVDA.
+
+### HU08 - Consultar información detallada de un Artista
+![image](https://github.com/user-attachments/assets/b8873108-3fe5-4b36-acd4-0a7a96dd8e7d)
+![image](https://github.com/user-attachments/assets/b3019c18-0517-48ff-b6e5-ed2ddc0ed9ad)
+
+**Sugerencias de Accesibilidad Detectadas**
+
+1. Item Descriptions
+- **Elemento:** Coordenadas `[12, 2067] [348, 2295]`
+- **Problema:** Varias descripciones duplicadas en elementos interactivos.
+- **Recomendaciones:**
+  1. Revisar y asignar descripciones únicas a los elementos afectados.
+  2. Asegurar que cada descripción sea específica y refleje el propósito del elemento.
+
+
+
+2. Unexposed Text
+- **Elemento:** Coordenadas `[497, 1839] [1032, 2007]`
+- **Texto Detectado:** "Agregar a álbum"
+- **Problema:** Texto visible no expuesto a herramientas de asistencia.
+- **Recomendaciones:**
+  1. Asociar el texto a un atributo accesible como `contentDescription` o `aria-label`.
+  2. Validar que el texto sea interpretado correctamente por lectores de pantalla como TalkBack.
+
+### HU15 - Agregar un álbum a un artista
+![image](https://github.com/user-attachments/assets/5314e5d6-3024-4cda-beb0-be7917c312fa)
+![image](https://github.com/user-attachments/assets/a9a7988d-f6bd-43c4-b392-28debd3956ad)
+![image](https://github.com/user-attachments/assets/dbbcae14-d487-4822-af76-16f25ec623b5)
+
+**Sugerencias de Accesibilidad Detectadas**
+
+1. Item Descriptions
+- **Elemento:** Coordenadas `[888, 1451] [1032, 1595]`
+- **Problema:** Varias descripciones duplicadas en elementos interactivos.
+- **Recomendaciones:**
+  1. Proveer etiquetas únicas (`contentDescription` o `aria-label`) que reflejen el propósito de cada elemento.
+  2. Validar las etiquetas utilizando lectores de pantalla como TalkBack.
+
+---
+
+2. Text Contrast
+- **Elemento:** Coordenadas `[715, 1907] [870, 1964]`
+- **Problema:** Contraste insuficiente entre el texto y el fondo, lo que puede dificultar su lectura.
+- **Recomendaciones:**
+  1. Ajustar los colores del texto o del fondo para alcanzar una relación de contraste de:
+     - **4.5:1** para texto normal.
+     - **3:1** para texto grande.
+  2. Validar el contraste ajustado con herramientas como **WebAIM Contrast Checker**.
+
+### HU07 - Comentar un álbum
+![image](https://github.com/user-attachments/assets/923400d2-9999-4b38-81c0-4f6034fc5def)
+![image](https://github.com/user-attachments/assets/5d961c7b-5ff4-41ba-9f05-1b8a97caa887)
+![image](https://github.com/user-attachments/assets/2d2c2681-b20f-43bf-85e1-942dfc2cfd3e)
+![image](https://github.com/user-attachments/assets/38c64dde-09ff-4300-b980-d4013265e612)
+
+**Sugerencias de Accesibilidad Detectadas**
+
+1. Item Label
+- **Problema:** Algunos elementos no cuentan con etiquetas accesibles para lectores de pantalla.
+- **Elementos afectados:**
+  - Coordenadas `[228, 936] [348, 1080]`
+  - Coordenadas `[348, 936] [468, 1080]`
+  - Coordenadas `[468, 936] [588, 1080]`
+  - Coordenadas `[588, 936] [708, 1080]`
+- **Recomendaciones:**
+  1. Asignar etiquetas accesibles a los elementos mediante el atributo `contentDescription`.
+  2. Asegurar que las etiquetas sean descriptivas y reflejen la función del elemento.
+
+---
+
+2. Touch Target
+- **Problema:** Las áreas táctiles de los elementos interactivos son demasiado pequeñas.
+- **Elementos afectados:**
+  - Coordenadas `[228, 936] [348, 1080]`
+  - Coordenadas `[348, 936] [468, 1080]`
+  - Coordenadas `[468, 936] [588, 1080]`
+  - Coordenadas `[588, 936] [708, 1080]`
+- **Recomendaciones:**
+  1. Aumentar el tamaño de las áreas táctiles a un mínimo de **48x48 dp**.
+  2. Verificar que las áreas no se solapen para evitar interacciones no deseadas.
+
+### Mensaje de Comentario 
+
+![image](https://github.com/user-attachments/assets/0e2f4088-c814-4f52-92ab-8137ceaced01)
+![image](https://github.com/user-attachments/assets/5aa62350-2476-4ce8-8f10-fe2bec5e39c1)
+
+No hay sugerencias de accesibilidad 
+
+### Listado de comentarios
+
+![image](https://github.com/user-attachments/assets/d87364ef-75a6-4a7e-b698-158637fa69da)
+![image](https://github.com/user-attachments/assets/412fb997-bbfe-49a3-b97c-97976878a7da)
+
+No hay sugerencias de accesibilidad 
+
+### HU09 - Crear un álbum
+![image](https://github.com/user-attachments/assets/7f697af5-c70f-4ef9-b844-8104d8006822)
+![image](https://github.com/user-attachments/assets/e9beb5ef-ac2a-46b3-b771-11c63713f1ff)
+
+No hay sugerencias de accesibilidad 
+
+### Calendario al crear un álbum
+![image](https://github.com/user-attachments/assets/5d431002-8604-4f77-9037-81646401ae46)
+![image](https://github.com/user-attachments/assets/1415a96a-7729-4f40-b88f-d503928fea18)
+
+**Sugerencias de Accesibilidad**: "Unexposed Text"
+
+**Problema Detectado**
+Durante las pruebas, se identificaron textos visibles que no están expuestos a herramientas de accesibilidad. Esto puede impedir que usuarios con discapacidades visuales accedan a información clave en la aplicación.
+
+**Elementos Afectados:
+1. **Elemento 1:**
+   - **Coordenadas:** `[48, 1185] [1032, 1377]`
+   - **Texto Detectado:** "November 2024"
+2. **Elemento 2:**
+   - **Coordenadas:** `[888, 1509] [1032, 1653]`
+   - **Texto Detectado:** "1 2"
+3. **Elemento 3:**
+   - **Coordenadas:** `[48, 1761] [1032, 2282]`
+   - **Texto Detectado:** "10 11"
+
+Recomendaciones:
+1. Asociar cada texto con atributos accesibles (`contentDescription` en Android o `aria-label` en web).
+2. Verificar que las etiquetas sean claras y reflejen el propósito del elemento.
+3. Validar las correcciones con herramientas como **TalkBack** o **Accessibility Scanner**.
+
+
+
+
+
+
+
+
+
+
 
