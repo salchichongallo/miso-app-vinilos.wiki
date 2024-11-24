@@ -340,8 +340,8 @@ No se genera ninguna sugerencia por parte del Inspecto Code
 - BurdownChart Sprint 2
 - Estrategia de pruebas y accesibilidad Sprint 3.
 - Resultados de accesibilidad.
-- Se genera el release. [Ver release.]()
-- Descargar [APK v1.2.0]()
+- Se genera el release. [Ver release.](https://github.com/salchichongallo/miso-app-vinilos/releases/tag/v2.5.0)
+- Descargar [APK v2.5.0](https://github.com/salchichongallo/miso-app-vinilos/releases/download/v2.5.0/app-debug.apk)
 
 
 
