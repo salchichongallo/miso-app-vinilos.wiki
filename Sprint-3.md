@@ -72,7 +72,16 @@ El Sprint 2 del proyecto puede considerarse un éxito tanto en términos de entr
 
 ![image](https://github.com/user-attachments/assets/f54c81a9-ff75-4368-9477-f7149eb21202)
 
-# Reporte de Accesibilidad
+# Estrategia de pruebas y Accesibilidad
+Documento: [estrategia-s3.pdf](https://github.com/user-attachments/files/17893735/estrategia-s3.pdf)
+
+## Resultados pruebas Manuales
+Video: 
+
+## Resultados pruebas Automatizadas
+Video: 
+
+## Resultados de Accesibilidad
 
 Este reporte documenta los resultados de las pruebas de accesibilidad realizadas en la aplicación Vinilos, evaluando su conformidad con los estándares WCAG. Las pruebas, ejecutadas en un dispositivo Samsung Galaxy S23, incluyeron herramientas como Accessibility Test, TalkBack y Inspector Code, para validar la navegación, usabilidad y calidad técnica, identificando posibles barreras y áreas de mejora.
 
