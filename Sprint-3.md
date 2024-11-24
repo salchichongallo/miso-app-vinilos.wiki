@@ -279,7 +279,40 @@ Recomendaciones:
 2. Verificar que las etiquetas sean claras y reflejen el propósito del elemento.
 3. Validar las correcciones con herramientas como **TalkBack** o **Accessibility Scanner**.
 
+## Pruebas TalkBack
 
+[Video de Pruebas TalkBack](https://uniandes-my.sharepoint.com/:v:/g/personal/l_bogotab_uniandes_edu_co/EdrlumNsRXJFldJk0woxCdUBAn-APbv67ez25-6IkliK8w?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=26FYqe)
+
+### **Resultados**
+
+| **Historia de Usuario**          | **Elemento/Flujo Probado**                           | **Resultado**        | **Observaciones**                                                                 |
+|----------------------------------|-----------------------------------------------------|----------------------|----------------------------------------------------------------------------------|
+| **HU01 - Consultar catálogo**    | Navegación en la cuadrícula de álbumes              | ✅ **Aprobado**      | Los álbumes tienen etiquetas descriptivas y la cuadrícula es accesible.         |
+| **HU02 - Consultar detalle**     | Etiquetas de portada, título y género               | ✅ **Aprobado**  | Las etiquetas son descriptivas |
+| **HU03 - Consultar artistas**    | Navegación en listado de artistas                  | ✅ **Aprobado**      | Biografías accesibles y correctamente etiquetadas.                              |
+| **HU07 - Comentar un álbum**     | Navegación por formulario y validaciones            | ⚠️ **Aprobado con Observaciones** | El botón "Agregar comentario" tiene área táctil pequeña para usuarios con dificultades motoras. |
+| **HU09 - Crear un álbum**        | Etiquetas de los campos del formulario              | ✅ **Aprobado**      | Todos los campos tienen etiquetas descriptivas y accesibles.                    |
+| **Login**        | Etiquetas de los campos de inicio de sesión             | ✅ **Aprobado**      | Todos los campos tienen etiquetas descriptivas y accesibles.                    |
+| **HU08 - Consultar Información Detallada de Artista**    | Navegación en detalle artistas                  | ✅ **Aprobado**      | Biografías accesibles y correctamente etiquetadas.                              |
+| **HU15 - Agregar un álbum a un artista**    | Formulario de asociación de álbum             | ✅ **Aprobado**      |  Las etiquetas son descriptivas                       |
+---
+
+### Problemas Detectados:
+1. **Área táctil insuficiente en el botón "Agregar comentario" (HU07)**:
+   - **Impacto:** Usuarios con dificultades motoras pueden encontrar difícil interactuar con este botón.
+   - **Recomendación:** Aumentar el tamaño del área táctil a un mínimo de **48x48 dp**.
+
+---
+
+### **Recomendaciones**
+1. Revisar y asignar etiquetas accesibles (`contentDescription`) a todos los elementos interactivos faltantes.
+2. Incrementar el tamaño del área táctil de los botones pequeños para cumplir con las pautas de accesibilidad de Android.
+3. Validar nuevamente los flujos después de implementar las correcciones.
+
+---
+
+### **Conclusión**
+Las pruebas con TalkBack confirman que la mayoría de los elementos de la aplicación **Vinilos** son accesibles y descriptivos. Sin embargo, se detectaron áreas de mejora en las etiquetas de algunos elementos y en el tamaño de ciertas áreas táctiles. Se recomienda priorizar estas correcciones para cumplir plenamente con los estándares de accesibilidad.
 
 
 
