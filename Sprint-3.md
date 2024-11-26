@@ -73,7 +73,7 @@ El Sprint 2 del proyecto puede considerarse un éxito tanto en términos de entr
 ![image](https://github.com/user-attachments/assets/f54c81a9-ff75-4368-9477-f7149eb21202)
 
 # Estrategia de pruebas y Accesibilidad
-Documento: [estrategia-s3.pdf](https://github.com/user-attachments/files/17893735/estrategia-s3.pdf)
+Documento: [estrategia-s3.pdf](https://github.com/user-attachments/files/17925928/estrategia-s3.pdf)
 
 ## Resultados pruebas Manuales
 Video: 
