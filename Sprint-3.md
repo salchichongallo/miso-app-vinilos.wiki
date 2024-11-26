@@ -76,7 +76,7 @@ El Sprint 2 del proyecto puede considerarse un éxito tanto en términos de entr
 Documento: [estrategia-s3.pdf](https://github.com/user-attachments/files/17925928/estrategia-s3.pdf)
 
 ## Resultados pruebas Manuales
-Video: 
+Video: [Pruebas Manuales S3](https://uniandes-my.sharepoint.com/:v:/g/personal/j_galindop_uniandes_edu_co/EZlUuynjh15Kk_0QqIZzbXEBco_RprNZySIDGJ0BupAHbw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=tTjoMA)
 
 ## Resultados pruebas Automatizadas
 Video: 
