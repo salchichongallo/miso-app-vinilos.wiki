@@ -14,7 +14,7 @@
 ## Evidencias de reunión
 Semana 7: [Video S7](https://uniandes-my.sharepoint.com/:v:/g/personal/j_galindop_uniandes_edu_co/ER5ngkWMJS1Pk2DWUX3rOfsBSxYBXv_jvAH0l3CMwUDouA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=5Ucz1w)
 
-Semana 8:
+Semana 8: [Video S8](https://uniandes-my.sharepoint.com/:v:/g/personal/j_galindop_uniandes_edu_co/EeKrWNp_cYVBs_1rdtV407wB7QfCZM6Me1K8smAo192_rA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=8T59QN)
 
 ## Retrospectiva Sprint 2
 Video Retrospectiva: [Video](https://uniandes-my.sharepoint.com/:v:/g/personal/j_galindop_uniandes_edu_co/EcjzF5KOYnNOtJizveC_NnQBDGyoyzqKNTwkyhoRH5ii6g?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=3gbJAY)
