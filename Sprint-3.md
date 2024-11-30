@@ -333,6 +333,10 @@ Las pruebas con TalkBack confirman que la mayoría de los elementos de la aplica
 
 No se genera ninguna sugerencia por parte del Inspecto Code
 
+## Microoptimizaciones sprint 3
+[Documento de Microoptimizaciones-sprint3.pdf](https://github.com/user-attachments/files/17966940/Microoptimizaciones-sprint3.pdf)
+
+
 
 ## Avances semana 7
 
