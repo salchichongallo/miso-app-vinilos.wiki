@@ -361,6 +361,17 @@ No se genera ninguna sugerencia por parte del Inspecto Code
 - Se genera el release. [Ver release.](https://github.com/salchichongallo/miso-app-vinilos/releases/tag/v2.5.0)
 - Descargar [APK v2.5.0](https://github.com/salchichongallo/miso-app-vinilos/releases/download/v2.5.0/app-debug.apk)
 
+## Entrega semana 8
+* Implementación de pruebas HU04 - Consultar información detallada de Artistas.
+* Implementación de pruebas HU07 - Crear álbum.
+* Implementación de pruebas HU15 - Agregar álbum a un artista.
+* Estrategia de pruebas y accesibilidad Sprint 3.
+* Resultados de accesibilidad.
+* Micro optimizaciones (Caching)
+* Reporte de perfilamientos
+* Release [v3.0.0](https://github.com/salchichongallo/miso-app-vinilos/releases/tag/v3.0.0)
+* Descargar [APK v3.0.0](https://github.com/salchichongallo/miso-app-vinilos/releases/download/v3.0.0/app-debug.apk)
+
 
 
 
