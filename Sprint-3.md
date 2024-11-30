@@ -336,6 +336,12 @@ No se genera ninguna sugerencia por parte del Inspecto Code
 ## Microoptimizaciones sprint 3
 [Documento de Microoptimizaciones-sprint3.pdf](https://github.com/user-attachments/files/17966940/Microoptimizaciones-sprint3.pdf)
 
+## Reporte de perfilamiento y desempeño
+
+| Evidencias |
+|-|
+|![image](https://github.com/user-attachments/assets/99205466-c39c-41de-9982-d9d9080fbd5c)|
+
 
 
 ## Avances semana 7
