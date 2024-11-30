@@ -79,7 +79,10 @@ Documento: [estrategia-s3.pdf](https://github.com/user-attachments/files/1796669
 Video: [Pruebas Manuales S3](https://uniandes-my.sharepoint.com/:v:/g/personal/j_galindop_uniandes_edu_co/EZlUuynjh15Kk_0QqIZzbXEBco_RprNZySIDGJ0BupAHbw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=tTjoMA)
 
 ## Resultados pruebas Automatizadas
-Video: 
+Video: [Pruebas Auto S3](https://uniandes-my.sharepoint.com/:v:/g/personal/j_galindop_uniandes_edu_co/EZvneoI-jY9KhqtUIOUNiz0Bf7rRDRZYgDD2rHrkTT4vVQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=nlVON7)
+
+![image](https://github.com/user-attachments/assets/972ec973-6b79-4634-a742-a3cd43350753)
+
 
 ## Resultados de Accesibilidad
 
