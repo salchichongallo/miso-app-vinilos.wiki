@@ -83,6 +83,8 @@ Video: [Pruebas Auto S3](https://uniandes-my.sharepoint.com/:v:/g/personal/j_gal
 
 ![image](https://github.com/user-attachments/assets/972ec973-6b79-4634-a742-a3cd43350753)
 
+## Defectos de pruebas
+No se reportan defectos.
 
 ## Resultados de Accesibilidad
 
