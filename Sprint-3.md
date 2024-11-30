@@ -341,6 +341,9 @@ No se genera ninguna sugerencia por parte del Inspecto Code
 | Evidencias |
 |-|
 |![image](https://github.com/user-attachments/assets/99205466-c39c-41de-9982-d9d9080fbd5c)|
+|![image](https://github.com/user-attachments/assets/bbe10be0-466a-48e3-ab9d-745eaf0b2bb7)|
+| Se logra apreciar un desempeño aceptable donde no se ve afectada la memoria y el consumo de CPU de la aplicación en las funcionalidades más grandes y complejas. |
+
 
 
 
